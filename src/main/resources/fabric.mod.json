@@ -1,0 +1,35 @@
+{
+	"schemaVersion": 1,
+	"id": "gdrive",
+	"version": "${version}",
+	"name": "GDrive Link Generator",
+	"description": "Generates direct download links from Google Drive share links",
+	"authors": [
+		"Developer"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/gdrivemod-zap/icon.png",
+	"environment": "server",
+	"entrypoints": {
+		"main": [
+			{
+				"value": "gdrivemodzap.Gdrivemod",
+				"adapter": "kotlin"
+			}
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.16.14",
+		"minecraft": "~1.20.1",
+		"java": ">=17",
+		"fabric-api": "*",
+		"fabric-language-kotlin": "*"
+	},
+	"suggests": {
+		"another-mod": "*"
+	}
+}
